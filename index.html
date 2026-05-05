@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    button{
+        font-size: 40px;
+        margin-top: 50px;
+        margin-left: 200px;
+    }
+</style>
+<body>
+    <button onclick="colorChange()">color change</button>
+</body>
+<script>
+    function colorChange(){
+        let red=Math.floor(Math.random()*256)
+        let green=Math.floor(Math.random()*256)
+        let black=Math.floor(Math.random()*256)
+
+        document.body.style.backgroundColor=`rgb(${red},${green},${black})`
+    }
+</script>
+</html>
